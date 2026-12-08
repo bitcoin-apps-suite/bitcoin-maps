@@ -188,7 +188,7 @@ const Taskbar: React.FC<TaskbarProps> = ({ onShowMap }) => {
         },
         { divider: true },
         { 
-          label: 'Purchase Tokens', 
+          label: 'Exchange', 
           action: () => window.location.href = '/exchange'
         },
         { 

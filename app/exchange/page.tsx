@@ -172,7 +172,7 @@ export default function ExchangePage() {
       <DevSidebar />
       <div className={`page-container ${!isMobile && !devSidebarCollapsed ? 'with-sidebar-expanded' : ''} ${!isMobile && devSidebarCollapsed ? 'with-sidebar-collapsed' : ''}`}>
         <div className="exchange-view">
-          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading, 'the "Purchase Tokens" menu item, which pointed to this page, has been renamed "Exchange".']} />
           <div className="exchange-view-header">
             <h1>📈 <span className="title-bitcoin-maps">Bitcoin Maps</span> <span className="title-exchange">Exchange</span></h1>
             <div className="author-type-toggle">
