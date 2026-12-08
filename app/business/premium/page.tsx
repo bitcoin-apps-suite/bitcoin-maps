@@ -6,6 +6,7 @@ import DevSidebar from '../../../components/DevSidebar'
 import Dock from '../../../components/Dock'
 import Taskbar from '../../../components/Taskbar'
 import '../../page-styles.css'
+import { Amendments } from '../../../components/Amendments';
 
 export default function BusinessPremiumPage() {
   const [devSidebarCollapsed, setDevSidebarCollapsed] = useState(() => {
@@ -230,39 +231,10 @@ export default function BusinessPremiumPage() {
           </div>
         </section>
 
-        {/* Success Stories */}
+        {/* Success stories removed 8 Dec 2026, see Amendments */}
         <section className="token-economics">
           <div className="container">
-            <h2>Success Stories</h2>
-            <div className="testimonials-grid">
-              <div className="testimonial-card">
-                <div className="company-logo">🏢</div>
-                <h4>LogiTech Corp</h4>
-                <p>"Bitcoin Maps premium features helped us optimize our delivery routes, reducing costs by 30% and improving customer satisfaction significantly."</p>
-                <div className="testimonial-author">
-                  <strong>Sarah Johnson</strong>
-                  <span>CTO, LogiTech Corp</span>
-                </div>
-              </div>
-              <div className="testimonial-card">
-                <div className="company-logo">🏛️</div>
-                <h4>City Planning Dept</h4>
-                <p>"The enterprise analytics and custom integrations allowed us to make data-driven urban planning decisions with unprecedented accuracy."</p>
-                <div className="testimonial-author">
-                  <strong>Michael Chen</strong>
-                  <span>Director, City Planning</span>
-                </div>
-              </div>
-              <div className="testimonial-card">
-                <div className="company-logo">🚚</div>
-                <h4>Global Shipping Inc</h4>
-                <p>"With unlimited API calls and white-label solutions, we built a complete logistics platform that serves millions of customers worldwide."</p>
-                <div className="testimonial-author">
-                  <strong>Emma Rodriguez</strong>
-                  <span>VP Engineering</span>
-                </div>
-              </div>
-            </div>
+            <Amendments items={['example success stories removed. They were illustrations, not real users.']} />
           </div>
         </section>
 
