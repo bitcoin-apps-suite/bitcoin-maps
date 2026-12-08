@@ -6,6 +6,7 @@ import DevSidebar from '../../components/DevSidebar'
 import Dock from '../../components/Dock'
 import Taskbar from '../../components/Taskbar'
 import './exchange.css'
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 interface MapListing {
   rank: number
@@ -171,6 +172,7 @@ export default function ExchangePage() {
       <DevSidebar />
       <div className={`page-container ${!isMobile && !devSidebarCollapsed ? 'with-sidebar-expanded' : ''} ${!isMobile && devSidebarCollapsed ? 'with-sidebar-collapsed' : ''}`}>
         <div className="exchange-view">
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
           <div className="exchange-view-header">
             <h1>📈 <span className="title-bitcoin-maps">Bitcoin Maps</span> <span className="title-exchange">Exchange</span></h1>
             <div className="author-type-toggle">
@@ -301,7 +303,7 @@ export default function ExchangePage() {
                     <th className="col-description">Description</th>
                     <th className="col-author">Provider</th>
                     <th className="col-stats">Views/Buys</th>
-                    <th className="col-shares">Shares</th>
+                    <th className="col-shares"><del>Shares</del> <AmendmentMark n={1} /></th>
                     <th className="col-revenue">Revenue</th>
                     <th className="col-price">Price</th>
                     <th className="col-market">Market Cap</th>
@@ -371,7 +373,7 @@ export default function ExchangePage() {
                       </td>
                       <td className="col-actions">
                         <div className="action-buttons">
-                          <button className="btn-buy">Buy</button>
+                          <button className="btn-buy" disabled title="Not offered (Amendment 3, 8 Dec 2026)"><del>Buy</del> Not offered</button>
                           <button className="btn-read">Access</button>
                         </div>
                       </td>
@@ -389,7 +391,7 @@ export default function ExchangePage() {
                     <th className="col-readers">Total Users</th>
                     <th className="col-revenue">Total Revenue</th>
                     <th className="col-rating">Avg Rating</th>
-                    <th className="col-shares">Shares</th>
+                    <th className="col-shares"><del>Shares</del> <AmendmentMark n={1} /></th>
                     <th className="col-price">Price</th>
                     <th className="col-market">Market Cap</th>
                     <th className="col-actions">Actions</th>
@@ -438,7 +440,7 @@ export default function ExchangePage() {
                       <td className="col-market">${(provider.marketCap / 1000).toFixed(1)}k</td>
                       <td className="col-actions">
                         <div className="action-buttons">
-                          <button className="btn-buy">Invest</button>
+                          <button className="btn-buy" disabled title="Not offered (Amendment 2, 8 Dec 2026)"><del>Invest</del> Not offered</button>
                           <button className="btn-read">View</button>
                         </div>
                       </td>

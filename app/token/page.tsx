@@ -6,6 +6,7 @@ import DevSidebar from '../../components/DevSidebar'
 import Dock from '../../components/Dock'
 import Taskbar from '../../components/Taskbar'
 import './token-page.css'
+import { Amendments, AmendmentMark, AMENDMENT_TEXT } from '../../components/Amendments';
 
 export default function TokenPage() {
   const [devSidebarCollapsed, setDevSidebarCollapsed] = useState(() => {
@@ -60,6 +61,7 @@ export default function TokenPage() {
       <DevSidebar />
       <div className={`token-page ${!isMobile && !devSidebarCollapsed ? 'with-sidebar-expanded' : ''} ${!isMobile && devSidebarCollapsed ? 'with-sidebar-collapsed' : ''}`}>
         <div className="token-container">
+          <Amendments items={[AMENDMENT_TEXT.noDividends, AMENDMENT_TEXT.noOffer, AMENDMENT_TEXT.noTrading]} />
           {/* Hero Section */}
           <section className="token-hero">
             <h1><span style={{color: '#ffffff'}}>The</span> Bitcoin Maps <span style={{color: '#ffffff'}}>Token</span></h1>
@@ -110,11 +112,11 @@ export default function TokenPage() {
                   who contribute meaningful geospatial data that gets verified and added to the platform
                 </li>
                 <li>
-                  <strong>Revenue Sharing:</strong> The Bitcoin Corporation LTD intends to distribute 
-                  dividends to token holders from subscription revenues and data marketplace fees
+                  <del><strong>Revenue Sharing:</strong> The Bitcoin Corporation LTD intends to distribute 
+                  dividends to token holders from subscription revenues and data marketplace fees</del> <AmendmentMark n={1} />
                 </li>
                 <li>
-                  <strong>Contribution = Ownership:</strong> Map data, receive tokens, share in success
+                  <del><strong>Contribution = Ownership:</strong> Map data, receive tokens, share in success</del> <AmendmentMark n={1} />
                 </li>
                 <li>
                   <strong>Transparent Allocation:</strong> All token grants are recorded on-chain via BSV
@@ -138,8 +140,8 @@ export default function TokenPage() {
                   capital raising. $BMAPS tokens are rewards for contribution, not investment instruments
                 </li>
                 <li>
-                  <strong>Future Equity:</strong> The Bitcoin Corporation LTD may incorporate and offer 
-                  regulated equity shares separately from the token system
+                  <del><strong>Future Equity:</strong> The Bitcoin Corporation LTD may incorporate and offer 
+                  regulated equity shares separately from the token system</del> <AmendmentMark n={2} />
                 </li>
               </ul>
             </div>
@@ -206,7 +208,7 @@ export default function TokenPage() {
                     <span className="arrow">→</span>
                   </div>
                   <div className="flow-item">
-                    <span>Dividends to $BMAPS holders</span>
+                    <del><span>Dividends to $BMAPS holders</span></del> <AmendmentMark n={1} />
                     <span className="arrow">→</span>
                   </div>
                   <div className="flow-item">
@@ -292,19 +294,19 @@ export default function TokenPage() {
             <h2>Legal & Regulatory Notice</h2>
             <div className="legal-content">
               <p>
-                <strong>Revenue Sharing Model:</strong> The $BMAPS token is designed to enable revenue 
+                <del><strong>Revenue Sharing Model:</strong> The $BMAPS token is designed to enable revenue 
                 sharing with mapping contributors through dividend distributions. Token holders may receive dividends 
-                based on platform revenues from subscriptions and marketplace fees.
+                based on platform revenues from subscriptions and marketplace fees.</del> <AmendmentMark n={1} />
               </p>
               <p>
-                <strong>Trading & Liquidity:</strong> The $BMAPS token is intended to be freely tradable 
+                <del><strong>Trading & Liquidity:</strong> The $BMAPS token is intended to be freely tradable 
                 on the Bitcoin Maps Exchange and associated platforms. We encourage an active secondary 
-                market to provide liquidity and price discovery for mappers' work.
+                market to provide liquidity and price discovery for mappers' work.</del> <AmendmentMark n={3} />
               </p>
               <p>
-                <strong>$BSHARE Fundraising:</strong> The Bitcoin Corporation LTD intends to issue $BSHARE 
+                <del><strong>$BSHARE Fundraising:</strong> The Bitcoin Corporation LTD intends to issue $BSHARE 
                 tokens as a fundraising mechanism. These tokens will represent participation in the mapping platform's 
-                success and may be offered through appropriate channels.
+                success and may be offered through appropriate channels.</del> <AmendmentMark n={2} />
               </p>
               <p>
                 By participating in the token ecosystem, you acknowledge that token allocation is discretionary, 
